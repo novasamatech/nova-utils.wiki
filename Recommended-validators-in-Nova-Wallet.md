@@ -4,7 +4,7 @@ Nova Wallet selects the top validators based on security and profitability crite
 Nova Wallet estimates APY for each validator and selects most profitable ones.
 
 ### Not oversubscribed
-Oversubscribed validators have more nominators then will be rewarded. Nova Wallet avoids oversubscribed validators in order to minimise change for nominator of not being rewarded in the future.
+Oversubscribed validators have more nominators then will be rewarded. Nova Wallet avoids oversubscribed validators in order to minimise chance for nominator of not being rewarded in the future.
 
 ### Having onchain identity
 Onchain identity provides nominator an opportunity to meet validator's operator and have a way to reach them in case of problems.

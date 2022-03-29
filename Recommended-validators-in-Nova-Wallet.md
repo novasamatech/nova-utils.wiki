@@ -1,4 +1,4 @@
-Nova Wallet will select the top validators based on security and profitability criteria
+Nova Wallet selects the top validators based on security and profitability criteria
 
 ### Most profitable
 Nova Wallet estimates APY for each validator and selects most profitable ones.

@@ -1,3 +1,3 @@
 todo
-# Metadata portal:
+# Metadata portal
 https://nova-wallet.github.io/metadata-portal/

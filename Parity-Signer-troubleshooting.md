@@ -1,7 +1,8 @@
-todo
+#todo
 
-# Metadata portal for Polkadot, Kusama, Westend
+# Metadata portals
+## Polkadot, Kusama, Westend
 https://metadata.parity.io/
 
-# Metadata portal for parachains
+## Parachains
 https://nova-wallet.github.io/metadata-portal/

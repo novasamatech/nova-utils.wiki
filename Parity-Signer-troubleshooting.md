@@ -1,6 +1,6 @@
 #todo
 
-# Metadata portals
+# How to update my Parity Signer's metadata?
 ## Polkadot, Kusama, Westend
 https://metadata.parity.io/
 

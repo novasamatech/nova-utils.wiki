@@ -4,5 +4,5 @@
 ## Polkadot, Kusama, Westend
 https://metadata.parity.io/
 
-## Parachains
+## Parachains, solochains
 https://nova-wallet.github.io/metadata-portal/

@@ -2,7 +2,9 @@
 
 Nova automatically generates EVM account after creating wallet. You can use it to access EVM dapps in Astar ecosystem.
 
-1. Get your EVM address: go to Nova wallet settings -> copy address from Moonbeam/Moonriver EVM networks
+1. Create new wallet in Nova wallet application
+
+2. Get your EVM address: connect to "Astar DApp Hub" -> use Nova Wallet (EVM) connection -> go Assets tab -> copy address from EVM Account: Ethereum Extension
 
 2. Transfer amount to EVM address: connect to "Astar DApp Hub" -> use Nova Wallet connection in dapp -> under Assets find ASTR -> transfer ASTR using copied address as destination
 

@@ -3,7 +3,7 @@
 * [Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-network-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version)
 * [Error: "bd error - invalid checksum" during the scanning in Parity Signer](#error-bd-error---invalid-checksum-during-the-scanning-in-parity-signer)
 * [Still have any issues?](#still-have-any-issues)
-* [Metadata portal links:](#metadata-portal-links)
+* [Metadata portal links](#metadata-portal-links)
 
 ## Error: “Bad input data. Input generated within unknown network”  
 
@@ -44,7 +44,7 @@ Please let us know by contacting us via email: support@novawallet.io and sending
 
 _NOTE: Never share your mnemonic passphrase (12 words) and/or other representation of your private keys! Admins/team members will never request it from you. Store your mnemonic passphrase/keys and any backups securely and privately._
 
-## Metadata portal links:
+## Metadata portal link:
 
 [Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend   
 [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains

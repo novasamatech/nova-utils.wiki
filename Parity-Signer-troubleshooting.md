@@ -1,3 +1,10 @@
+## Contents
+* [Error: “Bad input data. Input generated within unknown network”](#error-bad-input-data-input-generated-within-unknown-network)
+* [Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-network-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version)
+* [Error: "bd error - invalid checksum" during the scanning in Parity Signer](#error-bd-error---invalid-checksum-during-the-scanning-in-parity-signer)
+* [Still have any issues?](#still-have-any-issues)
+* [Metadata portal links:](#metadata-portal-links)
+
 ## Error: “Bad input data. Input generated within unknown network”  
 
 <p align="center">

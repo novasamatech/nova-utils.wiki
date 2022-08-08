@@ -15,7 +15,7 @@
 
 # If portal has outdated Metadata version?
 
-1. For metadata issues on [Nova Wallet Metadata Portal](https://github.com/nova-wallet/nova-utils/wiki/Parity-Signer-troubleshooting/#parachains-solochains) please [report us](mailto:support@novawallet.io)
+1. For metadata issues on [Nova Wallet Metadata Portal](#parachains-solochains) please [report us](mailto:support@novawallet.io)
 1. For metadata issues on [Parity Metadata page](https://github.com/nova-wallet/nova-utils/wiki/Parity-Signer-troubleshooting/#polkadot-kusama-westend) please wait until metadata will be updated
 
 # Error "bd error - invalid checksum" during scan procedure

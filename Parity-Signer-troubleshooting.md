@@ -10,8 +10,9 @@
 
 <img width="300" alt="update_metadata_error" src="https://user-images.githubusercontent.com/16337578/183389342-c3c8ba36-d9ae-4119-834c-4f8d0585cfa5.jpg">
 
-1. For Polkadot, Kusama, Westend networks use this [link](https://metadata.parity.io/) 
-2. Scan Metadata QR with Parity Signer and wait until update is finished
+1. For Polkadot, Kusama, Westend networks use this [link](https://metadata.parity.io/)
+2. For other networks (parachains, solochains, etc.) use this [link](https://nova-wallet.github.io/metadata-portal/)
+3. Scan Metadata QR with Parity Signer and wait until update is finished
 
 # If portal has outdated Metadata version?
 

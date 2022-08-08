@@ -39,8 +39,8 @@ Your Parity Signer has outdated information about the network you are signing a 
 
 Please let us know by contacting us via email: support@novawallet.io and sending the following information:
 1. Issue description — what happened?
-2. Parity Signer information: device platform (iOS/Android), app version and issue on Parity Signer device (if any)
-3. Nova Wallet information: device platform (iOS/Android), app version and issue on Nova Wallet device (if any)
+2. Parity Signer information: device platform (iOS/Android), app version, and the issue on Parity Signer device (if any)
+3. Nova Wallet information: device platform (iOS/Android), app version, and the issue on Nova Wallet device (if any)
 
 _NOTE: Never share your mnemonic passphrase (12 words) and/or other representation of your private keys! Admins/team members will never request it from you. Store your mnemonic passphrase/keys and any backups securely and privately._
 

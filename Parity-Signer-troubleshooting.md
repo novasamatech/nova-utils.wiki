@@ -3,7 +3,7 @@
 <img width="300" alt="missing network error" src="https://user-images.githubusercontent.com/16337578/183390942-95a273ca-6ac0-432d-8610-1ed73923bb01.jpg">
 
 1. Find missing network [here](https://nova-wallet.github.io/metadata-portal/)
-2. Scan Chains Specks QR with Parity Signer and add missing network
+2. Scan Chain Specks QR with Parity Signer and add missing network
 3. Scan Metadata QR with Parity Signer and wait until update is finished
 
 # How to update my Parity Signer's metadata?

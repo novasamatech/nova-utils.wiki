@@ -21,7 +21,9 @@
 # Error "bd error - invalid checksum" during scan procedure
 
 1. Restart scanning process
+
 ***
+
 ## Polkadot, Kusama, Westend
 https://metadata.parity.io/
 

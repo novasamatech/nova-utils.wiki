@@ -44,7 +44,7 @@ Please let us know by contacting us via email: support@novawallet.io and sending
 
 _NOTE: Never share your mnemonic passphrase (12 words) and/or other representation of your private keys! Admins/team members will never request it from you. Store your mnemonic passphrase/keys and any backups securely and privately._
 
-## Metadata portal link:
+## Metadata portal link
 
 [Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend   
 [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains

@@ -1,32 +1,43 @@
-# How to add missing network to Parity Signer?
+## Error: “Bad input data. Input generated within unknown network”  
 
+<p align="center">
 <img width="300" alt="missing network error" src="https://user-images.githubusercontent.com/16337578/183390942-95a273ca-6ac0-432d-8610-1ed73923bb01.jpg">
+</p>
 
-1. Find missing network [here](https://nova-wallet.github.io/metadata-portal/)
-2. Scan Chain Specks QR with Parity Signer and add missing network
-3. Scan Metadata QR with Parity Signer and wait until update is finished
+You are trying to sign transaction in the network which has not yet been added to your Parity Signer. Steps to solve this:
+1. Find network that you are trying to sing operation in on [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/)
+2. Select “Chains Specs” tab on top, scan QR code with Parity Signer to add the missing network
+3. Select “Metadata” tab on top, scan QR code with Parity Signer and wait until the update is finished
+4. Done! You have successfully added new network to Parity Signer with it’s up-to-date metadata. If you experiencing any issues please report to us (hyperlink)
 
-# How to update my Parity Signer's metadata?
+## Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”
 
+<p align="center">
 <img width="300" alt="update_metadata_error" src="https://user-images.githubusercontent.com/16337578/183389342-c3c8ba36-d9ae-4119-834c-4f8d0585cfa5.jpg">
+</p>
 
-1. For Polkadot, Kusama, Westend networks use this [link](https://metadata.parity.io/)
-2. For other networks (parachains, solochains, etc.) use this [link](https://nova-wallet.github.io/metadata-portal/)
-3. Scan Metadata QR with Parity Signer and wait until update is finished
+Your Parity Signer has outdated information about the network you are signing a transaction in. Steps to solve this:
+1. Find the network that you are trying to sign operation in on:
+* [Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend
+* [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains
+2. Select “Metadata” tab on top, scan the QR code with Parity Signer, and wait until the update is finished
+3. Done! You have successfully updated network information in the Parity Signer. If you experiencing any issues please report to us
 
-# If portal has outdated Metadata version?
+## Error: "bd error - invalid checksum" during the scanning in Parity Signer
 
-1. For metadata issues on [Nova Wallet Metadata Portal](#parachains-solochains) please [report us](mailto:support@novawallet.io)
-1. For metadata issues on [Parity Metadata page](#polkadot-kusama-westend) please wait until metadata will be updated
+1. Relaunch Parity Signer and try scanning the QR code again
+2. Done! Scanning works again. If you experiencing any issues please [report to us](#still-have-any-issues)
 
-# Error "bd error - invalid checksum" during scan procedure
+## Still have any issues?
 
-1. Restart scanning process
+Please let us know by contacting us via email: support@novawallet.io and sending the following information:
+1. Issue description — what happened?
+2. Parity Signer information: device platform (iOS/Android), app version and issue on Parity Signer device (if any)
+3. Nova Wallet information: device platform (iOS/Android), app version and issue on Nova Wallet device (if any)
 
-***
+_NOTE: Never share your mnemonic passphrase (12 words) and/or other representation of your private keys! Admins/team members will never request it from you. Store your mnemonic passphrase/keys and any backups securely and privately._
 
-## Polkadot, Kusama, Westend
-https://metadata.parity.io/
+## Metadata portal links:
 
-## Parachains, solochains
-https://nova-wallet.github.io/metadata-portal/
+[Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend   
+[Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains

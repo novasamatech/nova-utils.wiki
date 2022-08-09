@@ -4,7 +4,7 @@
 * [Error: "bd error - invalid checksum" during the scanning in Parity Signer](#error-bd-error---invalid-checksum-during-the-scanning-in-parity-signer)
 * [Still have any issues?](#still-have-any-issues)
 * [Metadata portal links](#metadata-portal-links)
-* [General tips on how to use Parity Signer(WIP)](#general-tips--on-how-to-use-parity-signer)
+* [General tips on how to use Parity Signer(WIP)](#general-tips-on-how-to-use-parity-signer)
 
 ## Error: “Bad input data. Input generated within unknown network”  
 

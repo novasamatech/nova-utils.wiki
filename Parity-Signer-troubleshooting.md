@@ -46,5 +46,5 @@ _NOTE: Never share your mnemonic passphrase (12 words) and/or other representati
 
 ## Metadata portal links
 
-[Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend   
-[Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains
+* [Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend   
+* [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains

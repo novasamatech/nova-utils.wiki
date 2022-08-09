@@ -15,7 +15,7 @@ You are trying to sign transaction in the network which has not yet been added t
 1. Find network that you are trying to sing operation in on [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/)
 2. Select “Chains Specs” tab on top, scan QR code with Parity Signer to add the missing network
 3. Select “Metadata” tab on top, scan QR code with Parity Signer and wait until the update is finished
-4. Done! You have successfully added new network to Parity Signer with it’s up-to-date metadata. If you experiencing any issues please report to us (hyperlink)
+4. Done! You have successfully added new network to Parity Signer with it’s up-to-date metadata. If you experiencing any issues please [report to us](#still-have-any-issues)
 
 ## Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”
 
@@ -28,7 +28,7 @@ Your Parity Signer has outdated information about the network you are signing a 
 * [Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend
 * [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains
 2. Select “Metadata” tab on top, scan the QR code with Parity Signer, and wait until the update is finished
-3. Done! You have successfully updated network information in the Parity Signer. If you experiencing any issues please report to us
+3. Done! You have successfully updated network information in the Parity Signer. If you experiencing any issues please [report to us](#still-have-any-issues)
 
 ## Error: "bd error - invalid checksum" during the scanning in Parity Signer
 

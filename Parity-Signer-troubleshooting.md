@@ -4,6 +4,7 @@
 * [Error: "bd error - invalid checksum" during the scanning in Parity Signer](#error-bd-error---invalid-checksum-during-the-scanning-in-parity-signer)
 * [Still have any issues?](#still-have-any-issues)
 * [Metadata portal links](#metadata-portal-links)
+* [General tips on how to use Parity Signer(WIP)](#general-tips--on-how-to-use-parity-signer)
 
 ## Error: “Bad input data. Input generated within unknown network”  
 
@@ -48,3 +49,8 @@ _NOTE: Never share your mnemonic passphrase (12 words) and/or other representati
 
 * [Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend   
 * [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains
+
+## General tips on how to use Parity Signer
+1. You need to add any new networks that you would like to sing operations in into the Parity Signer. For that, please use [Metadata portal links](#metadata-portal-links), scan "Chain spec" QR and then "Metadata" QR for adding new network to Parity Signer
+2. You need to maintain updates for networks' metadata on the Parity Signer. Usually, every network does the runtime upgrade every 2-4 weeks, therefore before signing any new operation check that you have the latest version of metadata on your Parity Signer
+3. Cross-chain transfers — you need to have metadata for both networks (e.g. you would like to transfer DOT from Polkadot to Acala, in this case you need to have both Polkadot and Acala networks in Parity Signer with up-to-date metadata)

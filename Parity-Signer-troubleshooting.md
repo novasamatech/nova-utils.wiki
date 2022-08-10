@@ -1,7 +1,8 @@
 ## Contents
 * [Error: “Bad input data. Input generated within unknown network”](#error-bad-input-data-input-generated-within-unknown-network)
-* [Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-network-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version)
+* [Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-network-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version) on iOS devices
 * [Error: "bd error - invalid checksum" during the scanning in Parity Signer](#error-bd-error---invalid-checksum-during-the-scanning-in-parity-signer)
+* [Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-network-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version-1) on Android devices
 * [Still have any issues?](#still-have-any-issues)
 * [Metadata portal links](#metadata-portal-links)
 * [General tips on how to use Parity Signer(WIP)](#general-tips-on-how-to-use-parity-signer)
@@ -21,7 +22,7 @@ You are trying to sign transaction in the network which has not yet been added t
 ## Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”
 
 <p align="center">
-<img width="300" alt="update_metadata_error" src="https://user-images.githubusercontent.com/16337578/183389342-c3c8ba36-d9ae-4119-834c-4f8d0585cfa5.jpg">
+<img width="300" alt="Update metadata error on iOS" src="https://user-images.githubusercontent.com/16337578/183389342-c3c8ba36-d9ae-4119-834c-4f8d0585cfa5.jpg">
 </p>
 
 Your Parity Signer has outdated information about the network you are signing a transaction in. Steps to solve this:
@@ -36,12 +37,25 @@ Your Parity Signer has outdated information about the network you are signing a 
 1. Relaunch Parity Signer and try scanning the QR code again
 2. Done! Scanning works again. If you experiencing any issues please [report to us](#still-have-any-issues)
 
+## Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”
+
+<p align="center">
+<img width="300" alt="Update metadata error on Android" src="https://user-images.githubusercontent.com/16337578/183908721-3e24d9d2-77cb-4837-9834-71c71e9efe6a.jpg">
+</p>
+
+Your Parity Signer has outdated information about the network you are signing a transaction in. Steps to solve this:
+1. Find the network that you are trying to sign operation in on:
+* [Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend
+* [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains
+2. Select “Metadata” tab on top, scan the QR code with Parity Signer, and wait until the update is finished
+3. Done! You have successfully updated network information in the Parity Signer. If you experiencing any issues please [report to us](#still-have-any-issues)
+
 ## Still have any issues?
 
 Please let us know by contacting us via email: support@novawallet.io and sending the following information:
 1. Issue description — what happened?
-2. Parity Signer information: device platform (iOS/Android), app version, and the issue on Parity Signer device (if any)
-3. Nova Wallet information: device platform (iOS/Android), app version, and the issue on Nova Wallet device (if any)
+2. Parity Signer information: device platform (iOS/Android), app version and the issue on Parity Signer device (if any)
+3. Nova Wallet information: device platform (iOS/Android), app version and the issue on Nova Wallet device (if any)
 
 _NOTE: Never share your mnemonic passphrase (12 words) and/or other representation of your private keys! Admins/team members will never request it from you. Store your mnemonic passphrase/keys and any backups securely and privately._
 

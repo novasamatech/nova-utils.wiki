@@ -5,7 +5,7 @@
 * [Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-network-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version-1) on Android devices
 * [Still have any issues?](#still-have-any-issues)
 * [Metadata portal links](#metadata-portal-links)
-* [General tips on how to use Parity Signer(WIP)](#general-tips-on-how-to-use-parity-signer)
+* [General tips on how to use Parity Signer](#general-tips-on-how-to-use-parity-signer)
 
 ## Error: “Bad input data. Input generated within unknown network”  
 

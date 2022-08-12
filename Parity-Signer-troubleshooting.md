@@ -1,8 +1,8 @@
 ## Contents
-* [Error: “Bad input data. Input generated within unknown network”](#error-bad-input-data-input-generated-within-unknown-network)
-* [Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-network-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version) on iOS devices
-* [Error: "bd error - invalid checksum" during the scanning in Parity Signer](#error-bd-error---invalid-checksum-during-the-scanning-in-parity-signer)
-* [Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-network-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version-1) on Android devices
+* [Error! “Bad input data. Input generated within unknown network”](#error-bad-input-data-input-generated-within-unknown-network)
+* [Error! “All parsing attempts failed with following errors...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-all-parsing-attempts-failed-with-following-errorsnetwork-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version)
+* [Error! "bd error - invalid checksum" during the scanning in Parity Signer](#error-bd-error---invalid-checksum-during-the-scanning-in-parity-signer)
+* [Error! “Failed to decode extensions...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-failed-to-decode-extensionsnetwork-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version)
 * [Still have any issues?](#still-have-any-issues)
 * [Metadata portal links](#metadata-portal-links)
 * [General tips on how to use Parity Signer](#general-tips-on-how-to-use-parity-signer)
@@ -19,7 +19,7 @@ You are trying to sign transaction in the network which has not yet been added t
 3. Select “Metadata” tab on top, scan QR code with Parity Signer and wait until the update is finished
 4. Done! You have successfully added new network to Parity Signer with it’s up-to-date metadata. If you experiencing any issues please [report to us](#still-have-any-issues)
 
-## Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”
+## Error: “All parsing attempts failed with following errors...Network spec version decoded from extensions (version) differs from the version in metadata (version)”
 
 <p align="center">
 <img width="300" alt="Update metadata error on iOS" src="https://user-images.githubusercontent.com/16337578/183389342-c3c8ba36-d9ae-4119-834c-4f8d0585cfa5.jpg">
@@ -37,7 +37,7 @@ Your Parity Signer has outdated information about the network you are signing a 
 1. Relaunch Parity Signer and try scanning the QR code again
 2. Done! Scanning works again. If you experiencing any issues please [report to us](#still-have-any-issues)
 
-## Error: “...Network spec version decoded from extensions (version) differs from the version in metadata (version)”
+## Error: “Failed to decode extensions...Network spec version decoded from extensions (version) differs from the version in metadata (version)”
 
 <p align="center">
 <img width="300" alt="Update metadata error on Android" src="https://user-images.githubusercontent.com/16337578/183908721-3e24d9d2-77cb-4837-9834-71c71e9efe6a.jpg">

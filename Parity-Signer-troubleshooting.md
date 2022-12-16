@@ -26,9 +26,7 @@ You are trying to sign transaction in the network which has not yet been added t
 </p>
 
 Your Parity Signer has outdated information about the network you are signing a transaction in. Steps to solve this:
-1. Find the network that you are trying to sign operation in on:
-* [Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend
-* [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains
+1. Find the network that you are trying to sign operation in on [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/)
 2. Select “Metadata” tab on top, scan the QR code with Parity Signer, and wait until the update is finished
 3. Done! You have successfully updated network information in the Parity Signer. If you experiencing any issues please [report to us](#still-have-any-issues)
 
@@ -44,9 +42,7 @@ Your Parity Signer has outdated information about the network you are signing a 
 </p>
 
 Your Parity Signer has outdated information about the network you are signing a transaction in. Steps to solve this:
-1. Find the network that you are trying to sign operation in on:
-* [Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend
-* [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains
+1. Find the network that you are trying to sign operation in on [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/)
 2. Select “Metadata” tab on top, scan the QR code with Parity Signer, and wait until the update is finished
 3. Done! You have successfully updated network information in the Parity Signer. If you experiencing any issues please [report to us](#still-have-any-issues)
 
@@ -59,10 +55,9 @@ Please let us know by contacting us via email: support@novawallet.io and sending
 
 _NOTE: Never share your mnemonic passphrase (12 words) and/or other representation of your private keys! Admins/team members will never request it from you. Store your mnemonic passphrase/keys and any backups securely and privately._
 
-## Metadata portal links
+## Metadata portal link:
 
-* [Parity metadata portal](https://metadata.parity.io/) for Polkadot, Kusama, and Westend   
-* [Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) for parachains and solochains
+[Nova Wallet metadata portal](https://nova-wallet.github.io/metadata-portal/) Polkadot, Kusama, Westend and other parachains
 
 ## General tips on how to use Parity Signer
 1. You need to add any new networks that you would like to sing operations in into the Parity Signer. For that, please use [Metadata portal links](#metadata-portal-links), scan "Chain spec" QR and then "Metadata" QR for adding new network to Parity Signer

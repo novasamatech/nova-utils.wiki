@@ -4,7 +4,7 @@
 * [Error! "bd error - invalid checksum" during the scanning in Parity Signer](#error-bd-error---invalid-checksum-during-the-scanning-in-parity-signer)
 * [Error! “Failed to decode extensions...Network spec version decoded from extensions (version) differs from the version in metadata (version)”](#error-failed-to-decode-extensionsnetwork-spec-version-decoded-from-extensions-version-differs-from-the-version-in-metadata-version)
 * [Still have any issues?](#still-have-any-issues)
-* [Metadata portal links](#metadata-portal-links)
+* [Metadata portal link](#metadata-portal-link)
 * [General tips on how to use Parity Signer](#general-tips-on-how-to-use-parity-signer)
 
 ## Error: “Bad input data. Input generated within unknown network”  
